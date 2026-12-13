@@ -1,0 +1,15 @@
+.to-do__item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border: 1px solid #6f6f6f;
+  border-radius: 5px;
+  padding: 40px 45px;
+}
+
+@media (width <= 600px) {
+  .to-do__item {
+    flex-wrap: wrap;
+    padding: 18px;
+  }
+}

@@ -1,0 +1,21 @@
+.to-do__item-text {
+  flex-grow: 1;
+  font-weight: 900;
+  font-size: 24px;
+  line-height: 29px;
+  color: #fff;
+  padding-inline-end: 50px;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+.to-do__item-text[contenteditable="true"] {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+@media (width <= 600px) {
+  .to-do__item-text {
+    flex-basis: 100%;
+    padding-inline-end: 0;
+  }
+}
